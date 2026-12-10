@@ -177,7 +177,7 @@ O aproveitamento segue o cálculo oficial: pontos conquistados (3 por vitória e
 ## Autora
 
 **Jaqueline Gomes**
-[GitHub](https://github.com/Jaqueline-gs) · [LinkedIn](https://www.linkedin.com/in/jaqueline-sgs)
+[GitHub](https://github.com/Jaqueline-gs) · [LinkedIn](https://www.linkedin.com/in/jaqueline-gs)
 
 ---
 
